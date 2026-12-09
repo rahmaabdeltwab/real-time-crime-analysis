@@ -1,0 +1,170 @@
+[
+  {
+    "original": "DR_NO",
+    "name": "dr_no",
+    "type": "long",
+    "nullable": false
+  },
+  {
+    "original": "Date Rptd",
+    "name": "date_rptd",
+    "type": "timestamp",
+    "nullable": false
+  },
+  {
+    "original": "DATE OCC",
+    "name": "date_occ",
+    "type": "timestamp",
+    "nullable": false
+  },
+  {
+    "original": "TIME OCC",
+    "name": "time_occ",
+    "type": "int",
+    "nullable": false
+  },
+  {
+    "original": "AREA",
+    "name": "area",
+    "type": "int",
+    "nullable": false
+  },
+  {
+    "original": "AREA NAME",
+    "name": "area_name",
+    "type": "string",
+    "nullable": false
+  },
+  {
+    "original": "Rpt Dist No",
+    "name": "rpt_dist_no",
+    "type": "int",
+    "nullable": false
+  },
+  {
+    "original": "Part 1-2",
+    "name": "part_1_2",
+    "type": "int",
+    "nullable": false
+  },
+  {
+    "original": "Crm Cd",
+    "name": "crm_cd",
+    "type": "int",
+    "nullable": false
+  },
+  {
+    "original": "Crm Cd Desc",
+    "name": "crm_cd_desc",
+    "type": "string",
+    "nullable": false
+  },
+  {
+    "original": "Mocodes",
+    "name": "mocodes",
+    "type": "string",
+    "nullable": true
+  },
+  {
+    "original": "Vict Age",
+    "name": "vict_age",
+    "type": "int",
+    "nullable": false
+  },
+  {
+    "original": "Vict Sex",
+    "name": "vict_sex",
+    "type": "string",
+    "nullable": true
+  },
+  {
+    "original": "Vict Descent",
+    "name": "vict_descent",
+    "type": "string",
+    "nullable": true
+  },
+  {
+    "original": "Premis Cd",
+    "name": "premis_cd",
+    "type": "int",
+    "nullable": false
+  },
+  {
+    "original": "Premis Desc",
+    "name": "premis_desc",
+    "type": "string",
+    "nullable": true
+  },
+  {
+    "original": "Weapon Used Cd",
+    "name": "weapon_used_cd",
+    "type": "int",
+    "nullable": true
+  },
+  {
+    "original": "Weapon Desc",
+    "name": "weapon_desc",
+    "type": "string",
+    "nullable": true
+  },
+  {
+    "original": "Status",
+    "name": "status",
+    "type": "string",
+    "nullable": false
+  },
+  {
+    "original": "Status Desc",
+    "name": "status_desc",
+    "type": "string",
+    "nullable": false
+  },
+  {
+    "original": "Crm Cd 1",
+    "name": "crm_cd_1",
+    "type": "int",
+    "nullable": false
+  },
+  {
+    "original": "Crm Cd 2",
+    "name": "crm_cd_2",
+    "type": "int",
+    "nullable": true
+  },
+  {
+    "original": "Crm Cd 3",
+    "name": "crm_cd_3",
+    "type": "int",
+    "nullable": true
+  },
+  {
+    "original": "Crm Cd 4",
+    "name": "crm_cd_4",
+    "type": "int",
+    "nullable": true
+  },
+  {
+    "original": "LOCATION",
+    "name": "location",
+    "type": "string",
+    "nullable": false
+  },
+  {
+    "original": "Cross Street",
+    "name": "cross_street",
+    "type": "string",
+    "nullable": true
+  },
+  {
+    "original": "LAT",
+    "name": "lat",
+    "type": "double",
+    "nullable": false
+  },
+  {
+    "original": "LON",
+    "name": "lon",
+    "type": "double",
+    "nullable": false
+  }
+]
